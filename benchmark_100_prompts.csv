@@ -1,0 +1,101 @@
+prompt,deck,deck_label,classic_5_code,classic_5_category,recommended_timer_sec,sketch_complexity_1_to_5,visual_note
+Apple,easy,Easy,O,Object,30,1,Single silhouette outline
+Banana,easy,Easy,O,Object,30,1,Single silhouette outline
+Sun,easy,Easy,O,Object,30,1,Single silhouette outline
+Moon,easy,Easy,O,Object,30,1,Single silhouette outline
+Star,easy,Easy,O,Object,30,1,Single silhouette outline
+Cloud,easy,Easy,O,Object,30,1,Single silhouette outline
+Rain,easy,Easy,O,Object,30,1,Single silhouette outline
+Rainbow,easy,Easy,O,Object,30,1,Single silhouette outline
+Tree,easy,Easy,O,Object,30,1,Single silhouette outline
+Flower,easy,Easy,O,Object,30,1,Single silhouette outline
+Alarm Clock,medium,Medium,O,Object,60,3,Compound noun or landmark
+Roller Coaster,medium,Medium,O,Object,60,3,Compound noun or landmark
+Ferris Wheel,medium,Medium,O,Object,60,3,Compound noun or landmark
+Hot Air Balloon,medium,Medium,O,Object,60,3,Compound noun or landmark
+Submarine,medium,Medium,O,Object,60,3,Compound noun or landmark
+Helicopter,medium,Medium,O,Object,60,3,Compound noun or landmark
+Fire Truck,medium,Medium,O,Object,60,3,Compound noun or landmark
+Ambulance,medium,Medium,O,Object,60,3,Compound noun or landmark
+Police Car,medium,Medium,O,Object,60,3,Compound noun or landmark
+Bulldozer,medium,Medium,O,Object,60,3,Compound noun or landmark
+Gravity,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Friction,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Momentum,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Magnetism,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Electricity,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Photosynthesis,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Evaporation,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Condensation,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Hibernation,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Migration,hard,Hard,D,Difficult,90,5,Abstract concept or visual idiom
+Puppy,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Kitten,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Goldfish,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Bumblebee,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Ladybug,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Caterpillar,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Butterfly,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Frog Prince,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Baby Chick,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Duckling,kids,Kids,P,Person / Place / Animal,90,1,Concrete ages 5-12 shape
+Zoom Fatigue,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Reply All Disaster,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Muted Microphone,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Out of Office,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Coffee Addiction,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Monday Morning,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Friday at 4:59 PM,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Office Potluck,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Watercooler Gossip,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Standing Desk,adults,Adults,AP,All Play,60,3,Work-safe situational comedy
+Titanic,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+Jurassic Park,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+The Lion King,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+Finding Nemo,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+Toy Story,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+Frozen,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+Shrek,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+Harry Potter,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+Star Wars,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+The Matrix,movies,Movies,P,Person / Place / Animal,60,3,Iconic prop or poster scene
+Santa Claus,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Mrs. Claus,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Rudolph,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Reindeer,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Sleigh,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Christmas Tree,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Tree Topper Star,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Angel Topper,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Ornament,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Tinsel,christmas,Christmas,AP,All Play,60,2,Seasonal holiday tradition
+Golden Retriever,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Poodle,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Dachshund,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Bulldog,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Tabby Cat,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Siamese Cat,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Hamster,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Guinea Pig,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Ferret,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Parakeet,animals,Animals,P,Person / Place / Animal,60,2,"Distinct ears, tail, or habitat"
+Running,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Jumping,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Swimming,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Diving,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Surfing,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Skiing,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Snowboarding,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Ice Skating,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Rollerblading,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Skateboarding,actions,Actions,A,Action,60,3,Dynamic stick-figure motion
+Toaster,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+Blender,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+Coffee Grinder,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+Kettle,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+French Press,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+Teapot,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+Waffle Maker,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+Slow Cooker,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+Frying Pan,objects,Objects,O,Object,45,2,Everyday household or tool silhouette
+Colander,objects,Objects,O,Object,45,2,Everyday household or tool silhouette

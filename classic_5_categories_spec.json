@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-04",
+  "reference_tool": "https://sketchwordgen.com/pictionary-categories",
+  "rules_reference": "https://sketchwordgen.com/how-to-play-pictionary",
+  "categories": [
+    {
+      "code": "P",
+      "name": "Person / Place / Animal",
+      "board_color": "Yellow",
+      "default_timer_sec": 60
+    },
+    {
+      "code": "O",
+      "name": "Object",
+      "board_color": "Blue",
+      "default_timer_sec": 60
+    },
+    {
+      "code": "A",
+      "name": "Action",
+      "board_color": "Orange",
+      "default_timer_sec": 60
+    },
+    {
+      "code": "D",
+      "name": "Difficult",
+      "board_color": "Green",
+      "default_timer_sec": 90
+    },
+    {
+      "code": "AP",
+      "name": "All Play",
+      "board_color": "Red / Magenta",
+      "default_timer_sec": 60,
+      "simultaneous_guessing": true
+    }
+  ],
+  "clue_boundaries": {
+    "allowed": [
+      "shapes",
+      "stick_figures",
+      "directional_arrows",
+      "plus_minus_dollar_symbols",
+      "erasing",
+      "two_panel_compounds"
+    ],
+    "prohibited": [
+      "letters",
+      "numbers",
+      "spoken_words",
+      "sound_effects",
+      "hand_gestures"
+    ]
+  }
+}
